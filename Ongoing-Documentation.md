@@ -28,8 +28,7 @@ Structure of interviews:
 
 <p align="center"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000007-b06e2417-3a25-474e-81a7-f5b6b49efa01.png"></p>
 
-
-<p align="centre"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000027-40597446-f2de-48bf-aace-c5c1378213a4.png"></p>
+<p align="center"> <img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000027-40597446-f2de-48bf-aace-c5c1378213a4.png"></p>
 
 
 From the above interview rounds, the main insights gathered are as follows:
