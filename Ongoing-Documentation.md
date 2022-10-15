@@ -9,6 +9,41 @@
 
 ## Week 8
 
+This week was the start of a major overhaul in terms of the way our group tackled the issue of cultural integration within the university environment. As we posed our ideas to the tutors, we were fired back with questions on testing the legitimacy of the methodology and solution we had originally proposed. Originally, we thought that incentives through the idea of monetisation was the right way to capture an individual to come to an activity and complete it happily but as the tutors questioned and as we found out through further research, this was not the case. 
+
+Our pivot for the project revolved around asking the question on what it truly meant for an individual to be culturally integrated. This was broken down into two major points:
+
+* Cultural integration doesn’t mean incentivising someone monetarily or rewarding them with prizes but rather, about facilitating an organic relationship between each other so that internationals and locals feel integrated within a particular group
+* In order for cultural integration to occur, there needs to be a mixture of both international and local students so that an organic relationship can occur between each other 
+
+Due to the redirection of our solution, more interviews were conducted to consider local perspective as well as attaining an understanding on how different social clubs were able to engage with their international students. Raw data from the interviews were then analysed and placed into a miro board for major common insights to be grouped up and discussed about.
+
+Structure of interviews:
+* 3 rounds of interviews were completed
+  * Round 2 interviews were based off asking further questions to individuals with supplementary questions on their experience with culturally integrating through social clubs and events
+  * Round 3A interviews were structured to attain the perspective of cultural integration from international students 
+  * Round 3B interviews were structured to attain further insights on how locals viewed cultural integration together with internationals
+
+<p align="center"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/195999972-514a4a99-00d3-4108-a26a-435063c97a9d.png"></p>
+
+<p align="center"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000007-b06e2417-3a25-474e-81a7-f5b6b49efa01.png"></p>
+
+
+<p align="centre"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000027-40597446-f2de-48bf-aace-c5c1378213a4.png"></p>
+
+
+From the above interview rounds, the main insights gathered are as follows:
+* Bringing people together through **commonalities** and thus **fostering long term friendship** rather than a short term friendship. 
+* Similarly, the idea of putting like minded people that have the same common goal in mind also works towards this. 
+* Creative **event driven system** that is looking to **facilitate interactions between individuals** or even groups.
+* **Mandatory events or actions**, though often negatively perceived, can be used as an **initial catalyst for cultural integration** which would lead to such events or actions being **perceived positively in the long run**
+
+In combination with interviews conducted, academic research was also completed to check existing solutions that had been implemented. These formed the bases of identification of what issues we should look out and the findings are as follows:
+
+* **Personalisation and long-term commitment** - a custom tailored plan that unifies events, cultural and social activities in a form of a journey that lasts throughout the semester.
+* **Unification of the search results** - events, social and cultural activities aggregator platform that acts as a central hub for UQ students to help them quickly learn about events, social and cultural activities.
+* **Improving cooperation and collaboration** - a Digital Ambassador AI system that motivates students to actively participate and engage in social and cultural activities by grading the level of performance, as well as assisting and guiding students towards stronger cooperation and collaboration.
+* **Increased performance through mandatory participation** - encourage students to attend cultural or social activities by introducing a partially mandatory enrollment system.
 
 ## Week 9
 
