@@ -1,4 +1,4 @@
-[Back to main page]()
+[Back to main page](https://github.com/a-siroki/mongus/wiki)
 #
 
 ## Week 6
