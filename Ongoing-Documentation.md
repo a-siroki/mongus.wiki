@@ -23,13 +23,14 @@ The system requirements we found are in the research report. The following is th
 
 The purpose of this prototype was to visualise the initial concept we created as well as to quickly test the concept with target users to find if they would use and find value in such an application. 
  As well as this, the purpose of the test the purpose of the tests was to find if the overall concept made sense to users in terms of how quickly they got a hold of the different menus and features. The users tested were found based on the personas we created as shown below:
-<img width="560" alt="Screen Shot 2022-10-15 at 9 37 39 pm" src="https://user-images.githubusercontent.com/88064178/195984445-88337bd0-c83b-4e42-97a1-1cc9d3708174.png">
-<img width="562" alt="Screen Shot 2022-10-15 at 9 37 13 pm" src="https://user-images.githubusercontent.com/88064178/195984454-d7231ee6-3921-4b48-8796-fb978ca1ff71.png">
-<img width="560" alt="Screen Shot 2022-10-15 at 9 37 26 pm" src="https://user-images.githubusercontent.com/88064178/195984458-033e7841-d1fc-47ac-9a4d-4f6eedffc215.png">
+<img width="360" alt="Screen Shot 2022-10-15 at 9 37 39 pm" src="https://user-images.githubusercontent.com/88064178/195984445-88337bd0-c83b-4e42-97a1-1cc9d3708174.png">
+<img width="362" alt="Screen Shot 2022-10-15 at 9 37 13 pm" src="https://user-images.githubusercontent.com/88064178/195984454-d7231ee6-3921-4b48-8796-fb978ca1ff71.png">
+<img width="360" alt="Screen Shot 2022-10-15 at 9 37 26 pm" src="https://user-images.githubusercontent.com/88064178/195984458-033e7841-d1fc-47ac-9a4d-4f6eedffc215.png">
 
 
 
 From this test we found that users could easily understand the purpose of the application and found value in such a solution. While some of the menus needed refining, the importance of validating the value our solution would bring to target users by visually showing it to them was the most important aspect of this testing. From this, we created the medium fidelity prototype: 
+<img width="1879" alt="Screen Shot 2022-10-15 at 9 39 29 pm" src="https://user-images.githubusercontent.com/88064178/195984531-4bdf4eb2-4f6d-417f-9fe3-e4ca32257404.png">
 
 
 ## Week 10
