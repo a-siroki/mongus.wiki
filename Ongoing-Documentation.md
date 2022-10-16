@@ -2,7 +2,40 @@
 #
 
 ## Week 6
+### **Initialised readings on previous report**
+As stated in our proposal "Cultural identity is the crux that allows a country to be independent but yet be enriched with individuals of different mentalities, lifestyles and preferences". Thus, the need for a cultural exchange stems from the biggest issues that international students and foreigners alike are facing during their lifetime such as language barriers, cultural differences and lack of opportunities to interact with the local environment. 
 
+Unfortunately, there are little to no solutions to help society break the formation of heterogeneous groups based on, for example, same cultural values, language spoken, political beliefs or religion. 
+
+Through readings on the previous report, however, we identified several design opportunities that could potentially reduce rapid increase in formation of heterogeneous groups. For example:
+* **Diversification** - an environment where people work together to achieve a common goal
+* **Unification** - introduce the formation of new groups through mixed working environments, socioeconomic status (high salary, new location), or mutual interests (sports)
+* **Immigrational Programs** - a mandatory participation course that helps foreigners to adjust to the new environment helps to form groups based on the same interest and goal 
+
+From an international student to an immigrant, it was evident from the previous readings that there are plenty of design opportunities that lie within the immigration and cultural integration domain. 
+
+_Next step was to identify the main domain space or a niche specific topic which we would like to solve._
+
+### Chose report domain
+Before choosing a specific aspect to focus on we narrowed down the problem space to university students only. This is because within a high school environment students collaborate and communicate on a daily basis in class where everyone studies in a mixed environment. In the universities, however, we discovered that relationships are mostly formed on homogeneous patterns (language, religion, culture). 
+
+This is because there are no mandated rules that imply visiting university on a daily basis () Thus an intervention or a design opportunity that promotes cultural diversification, unification and integration within the educational context had to be introduced.
+
+_Once we identified the main domain space and the problems associated with it, we brainstormed different design concepts in the ideation stage._
+
+### Developed key concepts through brainstorming
+The design opportunities or key concepts that were developed through the brainstorming session address several issues:
+* **Motivation** - help students to step out of their comfort zone and engage with people from different backgrounds
+* **Incentives** - another concept which implies rewarding students for participation in a sponsored activity
+* **Socialising** - event or an activity where students collaborate and cooperate in a multicultural group environment
+* **Gamification** - allow students collect points that can be used as an intervention that tackles procrastination (playing a game vs discovering new)
+
+_Once enough data was collected, we planned out several user interview sessions as well as used other means to derive as much qualitative and quantitative data as possible._
+
+### Planned out user interview first rounds
+From the demographic perspective we focused on international students aged 18 to 30 who are currently on a student visa. Furthermore, to fully comprehend the scope of the problem we were facing within our domain space, we were planning to conduct a first round of interviews and learn more about cultural assimilation. 
+
+_The idea was to identify primary obstacles (is it language, culture, or both?) that forbid students to culturally integrate into the society._
 
 ## Week 7
 
