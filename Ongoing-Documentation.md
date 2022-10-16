@@ -94,8 +94,6 @@ The purpose of this prototype was to visualise the initial concept we created as
 <img width="262" alt="Screen Shot 2022-10-15 at 9 37 13 pm" src="https://user-images.githubusercontent.com/88064178/195984454-d7231ee6-3921-4b48-8796-fb978ca1ff71.png">
 <img width="260" alt="Screen Shot 2022-10-15 at 9 37 26 pm" src="https://user-images.githubusercontent.com/88064178/195984458-033e7841-d1fc-47ac-9a4d-4f6eedffc215.png">
 
-
-
 From this test we found that users could easily understand the purpose of the application and found value in such a solution. While some of the menus needed refining, the importance of validating the value our solution would bring to target users by visually showing it to them was the most important aspect of this testing. From this, we created the medium fidelity prototype: 
 <img width="1879" alt="Screen Shot 2022-10-15 at 9 39 29 pm" src="https://user-images.githubusercontent.com/88064178/195984531-4bdf4eb2-4f6d-417f-9fe3-e4ca32257404.png">
 
@@ -116,6 +114,7 @@ First, we created a list of tasks that need to be completed by users, covering a
 For each user test, the team agreed to employ the following Human-Computer Interaction testing methods: Time on Task, Think Aloud and Post-Test Feedback Survey. 
 
 **Time on Task**: Record the time it takes for the user to complete each user task.
+
 **Think Aloud**: Ask the user to verbalise his thoughts during user task completion.
 
 **Post-Test: Feedback Survey**
@@ -138,7 +137,7 @@ The script was developed that would be read to each user to provide the user wit
 ![image](https://user-images.githubusercontent.com/109805074/196030301-151da55f-7db4-44e7-a475-cbe098f2756c.png)
 ![image](https://user-images.githubusercontent.com/109805074/196030303-3f9a73a6-1afe-417f-9565-4abd75451239.png)
 
-###Findings 
+### Findings 
 
 If Mungus application is going to push event notifications to encourage students to meet up with each other, don’t limit the events to specific group chats only. Rather, give the users an ability to browse all events in a form of a community page that is not tied down to their interests. Thus, having events both in a communal page and in group chats provides users with additional flexibility in which events they would like to attend. On the community wall, the users, for example, can see all ongoing events and join a general discussion with all university students participating. The links to sign up to the event can also be provided on the community wall.
 
@@ -161,6 +160,34 @@ The limitation of the current Figma prototype is that it is impossible to simula
 During the standup, the team explained the pivot made from the event-driven application proposed in Week 8 to a common interest interactive messaging application. The Figma prototype was shown to the tutors and the objectives of the application were explained.
 
 **Tutor Feedback and Reflection**
+**1.	Create a simulation of the group chats based on common interests**
+Mungus team needs to test whether the proposed application actually can spark a conversation between a group of students who do not know each other, based on a common interest or hobby. To do this, the team will create a simulation of the application’s functionality using an existing, external instant messaging application. The functionalities identified as concept requirements for the application should be tested such as communicating via text, images or gifs as well as automatically pushed event notifications and pushed memes that are supposed to encourage active communication for the members of the chat.
+
+**2.	Ensure to have a working group chat for the real prototype **
+The coded prototype must have a working group chat built-in as a core functionality, since the ability for users to communicate with each other is essential to testing the idea that common interests can provide users with enough motivation to communicate in the created group chats and thus contribute to cultural integration of international students and the development of friendships between international students and local students. 
+
+### Simulation 
+To simulate the effectiveness of the group chats, Mungus team decided to use a Discord channel for a simulation. Five volunteer users, of whom three were international students and two were domestic students were placed into a group chat based on a common interest – Counter Striker Global Offensive game. The users did not know each other prior to the simulation. 
+
+The team simulated “automated bot messages” by sending information into the chat via a text message. This was done once at the beginning of the simulation, with the following text:
+
+_“Hi everyone! We are very excited to introduce you to UQ’s chat functionality system! You have all been placed into this chat based on a similar group commonality – CSGO. This chat serves the purposes of allows you to get comfortable and meet up with one another prior to the orientation week!”_
+
+The event notifications were pushed into the group chat on the fourth day of the simulation to encourage communication. The events were related to the broader topic of “Videogames in Brisbane” and the following message was pushed as the simulated “automated bot message”:
+
+_“Hey everyone! Here are some events you may like to try out together!_
+1. _Supanova 2022- Brisbane _
+1. _General Games & Speed Run Showcase”_
+
+Over the course of six days, the team monitored chat activity and pushed events into the group chat on the fourth day of the simulation to encourage communication.
+
+### Findings
+All five users participated in chat communication during the simulation. The users primarily used text messages and emojis in their communication. One also posted a picture relevant to the CS:GO topic.
+
+The users were relatively consistent in keeping an active conversation, except for two days between Day 2 and Day 4 of the simulation where there was no communication. This resulted in Mungus team pushing the event notification into the group chat in an effort to encourage further communication. The event push resulted in strong user reengagement as users discussed the events in detail on the day of the push. 
+
+Overall, the group chat based on common interests, with automated bot guidance that pushed notifications into the group chat, resulted in an active conversation between the chat users. The users communicated via text and images and the conversation was relevant to the topic. While event notification sparked a conversation about users planning to go to one of the events, the users did not end up meeting up for the event. Despite that, the simulation has proven that group chats based on common interests will spark a conversation among students who do not know each other, which suggests that the proposed Mungus team has a realistic foundation behind their concept.
+
 
 ## Week 11
 
