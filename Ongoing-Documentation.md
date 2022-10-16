@@ -176,7 +176,7 @@ _“Hi everyone! We are very excited to introduce you to UQ’s chat functionali
 The event notifications were pushed into the group chat on the fourth day of the simulation to encourage communication. The events were related to the broader topic of “Videogames in Brisbane” and the following message was pushed as the simulated “automated bot message”:
 
 _“Hey everyone! Here are some events you may like to try out together!_
-1. _Supanova 2022- Brisbane _
+1. _Supanova 2022- Brisbane_
 1. _General Games & Speed Run Showcase”_
 
 Over the course of six days, the team monitored chat activity and pushed events into the group chat on the fourth day of the simulation to encourage communication.
