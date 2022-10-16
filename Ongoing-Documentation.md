@@ -138,7 +138,7 @@ The script was developed that would be read to each user to provide the user wit
 ![image](https://user-images.githubusercontent.com/109805074/196030301-151da55f-7db4-44e7-a475-cbe098f2756c.png)
 ![image](https://user-images.githubusercontent.com/109805074/196030303-3f9a73a6-1afe-417f-9565-4abd75451239.png)
 
-Findings 
+###Findings 
 
 If Mungus application is going to push event notifications to encourage students to meet up with each other, don’t limit the events to specific group chats only. Rather, give the users an ability to browse all events in a form of a community page that is not tied down to their interests. Thus, having events both in a communal page and in group chats provides users with additional flexibility in which events they would like to attend. On the community wall, the users, for example, can see all ongoing events and join a general discussion with all university students participating. The links to sign up to the event can also be provided on the community wall.
 
