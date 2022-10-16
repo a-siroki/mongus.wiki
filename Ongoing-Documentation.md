@@ -101,7 +101,66 @@ From this test we found that users could easily understand the purpose of the ap
 
 
 ## Week 10
+The week was designated to conducting user testing for the medium fidelity Figma prototype that was generated over the weekend of Week 9. 
+First, we created a list of tasks that need to be completed by users, covering all functionalities of the prototype. 
 
+**User Tasks**
+1. Sign up with your UQ email
+1. Respond to the survey questions
+1. Check all chats that are available on the platform
+1. Go back to your personalized chats
+1. Go to Game Of Thrones chat
+1. Add a new Member to your chat
+1. Remove a member of your chat called Donald Quartzenegger
+
+For each user test, the team agreed to employ the following Human-Computer Interaction testing methods: Time on Task, Think Aloud and Post-Test Feedback Survey. 
+
+**Time on Task**: Record the time it takes for the user to complete each user task.
+**Think Aloud**: Ask the user to verbalise his thoughts during user task completion.
+
+**Post-Test: Feedback Survey**
+1. What did you think of this application in terms of functionality and usability?
+1. Do you think this application would be helpful for you to get to know another individual? Why/why not?
+1. What could you think of to add towards this application to improve the sense of ‘community’ and facilitate the ability for someone within the chat to meet up with each other?
+1. How efficient were conversation starters?
+1. What did you think about the event starters? Do you think it helped you interact with new individuals?
+1. How likely are you to stay in contact with the individuals within the chats throughout a 3/6/12 month’s time? 
+1. How likely are you to hang out with these individuals in person?
+1. Was there anything about this application you thought wasn’t necessary/ was needed?
+
+**The Script**
+The script was developed that would be read to each user to provide the user with information about concept behind the prototype and to set expectations for the user testing session.
+
+“We are developing an instant messaging application for international and local students that will facilitate cultural integration by encouraging communication between users to assist them in making new friends and developing positive, long-lasting relationships with each other. Within the application, you will be able to provide details about your interests and hobbies during the sign-up process which will be made compulsory for all incoming students at your university. Based on your interests, you will be placed into chat groups with students who share your interests. As part of the survey, you will respond to questions related to your leadership ability and level of extrovertness and the person with the highest scores on these questions will be made the administrator of your group chats. Within each chat that you are assigned to, you will be able to communicate with peers via text messages, images, videos and gifs. Automated bot messages with relevant local event notifications and memes will be periodically sent into your group chats to stimulate activity in the group chats. You will also be able to browse all chats that you have not been assigned to, with an ability to join any additional group chat that might interest you.”
+
+![image](https://user-images.githubusercontent.com/109805074/196030297-a5a0fcb0-a85a-497b-a6d9-43b5f8a2ed54.png)
+![image](https://user-images.githubusercontent.com/109805074/196030300-01b04542-92f5-412a-bc6d-f41db150faa0.png)
+![image](https://user-images.githubusercontent.com/109805074/196030301-151da55f-7db4-44e7-a475-cbe098f2756c.png)
+![image](https://user-images.githubusercontent.com/109805074/196030303-3f9a73a6-1afe-417f-9565-4abd75451239.png)
+
+Findings 
+
+If Mungus application is going to push event notifications to encourage students to meet up with each other, don’t limit the events to specific group chats only. Rather, give the users an ability to browse all events in a form of a community page that is not tied down to their interests. Thus, having events both in a communal page and in group chats provides users with additional flexibility in which events they would like to attend. On the community wall, the users, for example, can see all ongoing events and join a general discussion with all university students participating. The links to sign up to the event can also be provided on the community wall.
+
+Since Mungus users must sign up and log in with their UQ email (as the sign up process is mandatory for incoming university students), inform the users that they must sign up with their UQ email to make the sign up process rather than any email that they may otherwise use. 
+
+The survey for interests is not user friendly as the questions asked are too broad, generic and do not provide the user with enough understanding why Mungus application is collecting this data. Thus, the interests survey page must provide a clear reasoning for the goal of the survey, which can be the title of the page. Furthermore, the user does not know how to respond to the broad question “What are your interests”; rather, provide the users with an ability to provide bullet point answers to the question. Lastly, it is best to tie down the survey to UQ on-campus activities to make the questionnaire more tangible to the university activities. Thus, ask questions with regard to university specific activities such as “Networking events” or “Sporting events”.
+
+The second page of the survey, “Leadership and Extrovertness” is not intuitive in its design. The page should have a title that is clearly tied to the questions in the survey – “Personal Characteristics” would be a great name, for example. 
+
+Add a search bar to be able to search for any chat that the users are not currently a part of to facilitate the searching process.
+
+Make the buttons larger and more colourful to let the users know where they should click to proceed to different pages. Time on Task results support this motion, since the screens with grey buttons took long to complete. 
+
+Make the group chat icons interactive to add more interactivity which will provide a more modern website feel. As such, a “Hover” effect can be added when the users are hovering over a group chat when they are selecting between group chats that they are a part of. Hovering over a group chat will enlarge the chat icon. 
+
+The limitation of the current Figma prototype is that it is impossible to simulate a real conversation with users. Thus, having an interactive chat in the group is essential to test the effectiveness of the prototype to stimulate communication based on common interests
+
+### Stand-up
+
+During the standup, the team explained the pivot made from the event-driven application proposed in Week 8 to a common interest interactive messaging application. The Figma prototype was shown to the tutors and the objectives of the application were explained.
+
+**Tutor Feedback and Reflection**
 
 ## Week 11
 
