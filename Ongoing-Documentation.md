@@ -160,10 +160,10 @@ The limitation of the current Figma prototype is that it is impossible to simula
 During the standup, the team explained the pivot made from the event-driven application proposed in Week 8 to a common interest interactive messaging application. The Figma prototype was shown to the tutors and the objectives of the application were explained.
 
 **Tutor Feedback and Reflection**
-**1.	Create a simulation of the group chats based on common interests**
+**1. Create a simulation of the group chats based on common interests**
 Mungus team needs to test whether the proposed application actually can spark a conversation between a group of students who do not know each other, based on a common interest or hobby. To do this, the team will create a simulation of the application’s functionality using an existing, external instant messaging application. The functionalities identified as concept requirements for the application should be tested such as communicating via text, images or gifs as well as automatically pushed event notifications and pushed memes that are supposed to encourage active communication for the members of the chat.
 
-**2.	Ensure to have a working group chat for the real prototype **
+**2. Ensure to have a working group chat for the real prototype**
 The coded prototype must have a working group chat built-in as a core functionality, since the ability for users to communicate with each other is essential to testing the idea that common interests can provide users with enough motivation to communicate in the created group chats and thus contribute to cultural integration of international students and the development of friendships between international students and local students. 
 
 ### Simulation 
