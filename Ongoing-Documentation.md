@@ -57,6 +57,8 @@ Structure of interviews:
   * Round 3A interviews were structured to attain the perspective of cultural integration from international students 
   * Round 3B interviews were structured to attain further insights on how locals viewed cultural integration together with internationals
 
+Link to MIRO board: https://miro.com/app/board/uXjVPXQH1DI=/?share_link_id=897301423509
+
 <p align="center"><img width="1000" alt="image" src="https://user-images.githubusercontent.com/109809229/195999972-514a4a99-00d3-4108-a26a-435063c97a9d.png"></p>
 
 <p align="center"><img width="1000" alt="image" src="https://user-images.githubusercontent.com/109809229/196000007-b06e2417-3a25-474e-81a7-f5b6b49efa01.png"></p>
