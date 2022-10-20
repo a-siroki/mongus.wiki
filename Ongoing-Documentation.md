@@ -191,9 +191,11 @@ Overall, the group chat based on common interests, with automated bot guidance t
 
 ## Week 11
 
-### Code and User Testing
+### Code and Development
+Hazeem explains the code and development stage
 
-insert 
+### User Testing Summary
+ 
 
 ### Promotional Material and Poster
 
