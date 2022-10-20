@@ -136,3 +136,12 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 - Testing session analysis and reflection
 - HTML, CSS for web application
 - Documentation
+
+### Yash Sharma
+- User testing in three rounds of interviews
+- Data analysis of interviews
+- Product research when pivoting 
+- Concept design for group chat simulation
+- Documentation
+- Formed product pitch 
+
