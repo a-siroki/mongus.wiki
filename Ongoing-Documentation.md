@@ -195,7 +195,24 @@ Overall, the group chat based on common interests, with automated bot guidance t
 Hazeem explains the code and development stage
 
 ### User Testing Summary
+**Before conducting a user testing session, we completed all tasks with expert users to establish the golden standard**
+In total of five sessions with expert users were conducted where they were asked to complete a number of tasks. Time recorded allowed us to establish specific guidelines in order to evaluate how much time is needed to complete a task. After, we conducted additional user testing sessions, but this time, only with regular users derived from our target audience. As shown in the Table 1 below, this approach allowed us to measure timing necessary to accomplish the task. We used it as a benchmark to evaluate pages that require attention. We note that anything between a 10% proximity is considered as close enough to the ‘_golden standard_’ anything between 10-15% is the ideal section and anything past 15% of the golden standard is described as non-acceptable. Below table represents summary of both sessions conducted and the ratio.
+
+
+| Task Number                                           | Time on Task **Expert** | Time on Task **Regular User** | Ratio |
+|-------------------------------------------------------|---------------------|---------------------------|-------|
+| 1 Sign up                                             |  14 seconds         | 12 seconds                | 15%   |
+| 2 Survey Questions                                    | 53 seconds          | 48 seconds                | 10%   |
+| 3 Check all chats                                     | 22 seconds          | 27 seconds                | 22%   |
+| 4 Go back to personal chats                           | 5 seconds           | 5 seconds                 | 0%    |
+| 5 Go to Game of Thrones and text someone              | 28 seconds          | 33 seconds                | 15%   |
+| 6 Visit Community Page and learn more about the event | 12 seconds          | 16 seconds                | 35%   |
+| 7 Visit Community Page and Join the discussion        | 15 seconds          | 14 seconds                | 0%    |
  
+Table shows time needed to accomplish a task and the difference between expert and regular users in terms of ratio. This helped us to identify issues with the flow and pages.
+
+### User Test Session
+
 
 ### Promotional Material and Poster
 
