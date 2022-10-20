@@ -120,3 +120,12 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 1. Tutorial guideline for first time users is needed to step users through the web application, allowing them to fully explore the functionalities within the web and breaking down of any misconceptions of the application. This enables individuals to get past the initial ‘user interaction barrier’ they may face.
 1. Implementation of an add/remove as well as report functionality would allow for the continuation of the cultural integration process. This is because it would enable users the freedom to join/ leave chats if they think that it will improve their journey to culturally integrate and form meaningful relationships
 1. Creation of mini breakout chat rooms would satisfy the system requirement of common interests, allowing users to easily connect to others who have the same niche interest.
+
+## Team Roles
+
+# Sergey Gerasimov
+- Research, Interviews, Data Collection and Analysis
+- Concept Design and Requirements
+- Figma Prototype
+- HTML pages for Coded Prototype
+- Documentation
