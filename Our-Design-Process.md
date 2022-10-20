@@ -14,6 +14,16 @@ Conference Poster:
 
 
 ![image](https://user-images.githubusercontent.com/109805074/196888905-6d562a3b-8880-4ea4-9443-42d8dacaae7d.png)
+
+# Prototype Link
+
+User will require cloning of this git repo before opening up the html files.
+
+Go into command prompt/ terminal.
+Type in "Git Clone https://github.com/a-siroki/mongus.git" - This should clone the latest repository and allow you to open up the web application. - Alternatively, you can download the entire repository by clicking "Code" and selecting the download zip file.
+Upon unzipping the file, open the index.html.
+Please make sure that all details of the form is completed before submitting to the next form. Your name will be a key aspect of the implementation of the prototype. Without this, the web application WILL NOT WORK properly.
+
 # Summary 
 Many international students tend to struggle with cultural integration into local culture as they often fail to make local Australian friends. Similarly, many local students who have just enrolled at a university struggle to find new friends, particularly at the beginning of their university journey. 
 
