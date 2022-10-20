@@ -39,6 +39,189 @@ _The idea was to identify primary obstacles (is it language, culture, or both?) 
 
 ## Week 7
 
+### Finalising Domain Concept
+
+As mentioned before, cultural integration is a topic that many individuals face
+upon arriving into a new country. This issue is more prominent for individuals
+who go over to a new country and must integrate immediately within the
+workforce because of the stark cultural differences they must learn. On the
+contrary however, due to the nature of the learning environment experienced
+within universities and schools, individuals are more likely to feel less judged
+for mistakes made. Thus, this increases the learning capabilities of one and
+ultimately, maximises the response time to culturally integrate within a
+society.
+Based off the above rationale, it would be reasonable to narrow down our
+problem space to only view learning environments, particularly universities.
+The reason why we have chosen this is because of the differences in choices
+of inter-relational friendships within a high school and tertiary environment.
+To elaborate, within a high school environment, individuals are forced to
+make and meet new friends within school as they are mandated to go to
+school five days a week. However, tertiary students are not mandated to go to
+university on a five-day basis but rather on a ‘as and when’ basis (E.g. if you
+have a tutorial to go to, you have the option to show up for that class or
+attend another session/ watch the recording of it).
+
+The overarching problem is that international students have the tendency to
+group and make friends of the same ethnicity or that are of a homogenous
+group. This problem can be broken down into further sub-categories such as
+language barriers and cultural clashes which exist partially because of this
+issue.
+As seen later on within the research conducted, many international students
+have the tendency to stick towards a homogenous group where the diversity
+of language is less prominent than a multiculturally integrated social group.
+This causes a problem for students that may not be able to speak the host
+country’s language well since they are only forced to practice it during
+assessment submissions. Looking at the larger scope of things, this then has a
+causal effect when they go out into the working world. This is because being
+able to articulate and communicate in an effective and efficient manner is of
+utmost importance.
+
+Segmentation of different cultures through the continuity of being within a
+homogenous group poses a major issue. Due to students staying within the
+same ethnic group, the ability for one to learn aspects of another culture is
+limited.
+When this occurs, cultural clashes could occur within different social groups.
+Similarly, when this issue is amplified, it can affect an individual on a spectrum
+of emotion, physical and mental factors. What one culture may seem as
+reasonably acceptable may be seen as an insult within another and this is the
+crux of the matter.
+
+### Academic Research
+
+Based on the academic research, the design opportunities that
+could potentially reduce the number of formed heterogeneous groups lie
+within:
+* Diversification - forming groups based on a common cause, for example,
+achieving something together, working on a same goal can break the
+tendency to form groups based on race, language, gender, ethnicity.
+* Socioeconomic Unification - people are forced to leave heterogeneous
+groups because new groups will be formed based on income which might
+affect their geographical location (ex. buying a house in a new
+neighbourhood and meeting new neighbours), what school or university
+they study in (level of education) as well as hobbies, interests, or professional
+skills which help to establish new work relationships with other people.
+* Educational Intervention - an obligatory language course aimed at
+heterogeneous groups which consists of topics that can help people to
+quickly integrate into a new society. This method helps individuals to form
+new groups based on interests and common goals, for example, finding a
+new job, rather than staying in the heterogeneous circle because of
+personal prejudice, race, or religious beliefs.
+
+### Interview Insights
+
+From conducting primary research through interviewing international
+students, the following key insights have been identified; event driven
+integration, language training and mutual commonalities.
+Events are an effective methodology to encourage cultural integration. Most
+international students have mentioned that their maximum interaction with
+the local community has been facilitated through university class groups,
+student society-run social events and union-run activities. This suggests the
+inherent need for an initial push to help encourage individuals to step outside
+and make friendships out of their comfort zones. The reliance on externally
+platformed events suggests reluctance for approaching new
+individuals/groups alone. This helps form an understanding that social
+cohesion has to be developed and crafted as individuals seek to leverage
+existing opportunities to culturally assimilate within society, even if there is
+strong self-motivation to culturally integrate within society individuals will be
+shy to make the first step or will not know how to properly integrate and
+therefore need to be given opportunities through events to do so.
+From analysing the interviews an understanding can be developed on the
+nature of language barriers. This is that international students primarily
+understand English and are able to recall the appropriate vocabulary and
+syntax, but their ability to speak English is mostly perceived to be weak due to
+their accent; which is the tone and pronunciation of words, this helps gain an
+understanding that cultural integration and overcoming language barriers for
+most international students is not about learning a completely new language
+but instead it is about understanding the way of speaking that particular
+language (pronunciation, tone).
+Furthermore, the interviews help gain an insight that most international
+students socialise within their groups that consist of students from similar
+origins and they primarily communicate in their native language to each
+other. This suggests that the opportunities to practice English are generally
+limited to students outside of their comfort zone. Using the interview insights
+collected it can be determined that the perceived language barrier can be
+overcome through opportunities to re-train individuals in pronouncing words
+in Australian mannerisms and by increasing their opportunities to practice
+speaking the language.
+
+Culture and situation plays a large role for integration within foreign society.
+The interviews collected displayed that a majority of international students
+have social groups that primarily consist of students from similar origins. This
+can be rationalised as individuals of similar origins share similar values and
+culture, this helps them connect as it is a point of commonality. Furthermore,
+individuals who are in situations where they need to culturally integrate find
+comfort in others who share similar experiences. This helps create an
+understanding of human psychology, as comfort is found in areas where
+there are common values, culture and interests; these similarities are what
+can bring individuals together. In the space of cultural integration focusing on
+how to find similarities between individuals with different backgrounds would
+be a point to consider as people require mutual similarities to connect.
+Forming potential solutions which aid the creation of a broader comfort zone
+will allow international students to integrate more effectively within
+Australian society.
+
+### Target Audience
+
+We focus on designing for UQ international students aged 18 to 30 who are
+currently on a student visa. These students can be pursuing their bachelors,
+masters and phD level coursework and are enrolled internally so that they can
+be physically present at UQ sponsored events. The students within the target
+audience all come from different cultures and possibly countries and do not
+speak English as a native language.
+
+**Skills**
+
+The students have a relatively high level of education as they all finished high
+school in order to enrol at UQ; furthermore, these students possess English
+language skills up to IELTS pass rate standard - an English language test that
+students have to take prior to admission and enrolment in UQ.
+
+**Values**
+
+The target audience values friendship and communication with people in
+social settings. These student's friend groups mostly consist of friends who
+come from the same culture as them; however, the target audience students
+at the very least possess a low level of determination to branch out of their
+culture and to integrate into the broader community. This aspect is
+particularly important as students with no determination to socialise at UQ
+events would be much harder to appeal to through our social mobile
+application.
+
+**Workflows**
+
+Viewing our audiences’ workflows, we note from the research conducted that
+international students tend to combat cultural integration through finding
+comfort with a homogenous social group. Through this, they are able to
+connect and relate more easily to one another as they were able to speak a
+common language. Though this workflow may be helpful and even necessary
+for cultural integration, we have found that individuals would stay within this
+comfort zone and never expand their network, leading to the problem at
+hand. Furthermore, through this workflow, students felt it awkward to speak
+English within a Chinese social group and hence, did not practice it,
+furthering the cultural integration issue explored.
+
+**Experiences**
+
+The experiences that our targeted users have would include having a
+tendency to stay within a homogeneous social group. This factor could be led
+by a introverted aspect as they may not wish to move outside of their comfort
+zone to seek a broader culture experience. Furthermore, the targeted
+audience could have experience with low self-esteem/determination, which
+also contributes towards the tendency for them to stay within their comfort
+zone. Finally, a major aspect that may contribute towards their experiences
+could be the lack of information being presented to them.
+
+**Priorities**
+
+Based off the initial research conducted, the priorities of our targeted
+audience could consist of a tendency to stay in rather than to go out due to
+their introverted nature. Following this, comfort would also be a priority for
+them compared to actively seeking out new social groups to culturally
+integrate into. This can be contributed to an embarrassment factor when
+trying to culturally integrate due to the thought of judgement from other
+individuals.
+
+_By the end of this week we had written and completed our concept proposal._
 
 ## Week 8
 
