@@ -195,7 +195,7 @@ Overall, the group chat based on common interests, with automated bot guidance t
 Hazeem explains the code and development stage
 
 ### User Testing Session Summary
-The primary purpose of the [user testing session](https://github.com/a-siroki/mongus/wiki/User-Testing-Session-Data) was to evaluate our concept from two different perspectives. **Firstly**, we identified weaknesses in the design and usability issues of the app. Collected feedback will be used to improve the overall satisfaction from using the app. **Secondly**, [user testing](https://github.com/a-siroki/mongus/wiki/User-Testing-Session-Data) feedback helped to evaluate the eligibility of the concept in terms of derived value from using the app - unite students based on common interests.
+Below is the summary derived from the [user testing session](https://github.com/a-siroki/mongus/wiki/User-Testing-Session-Data) where we asked participants to engage with the final version of our prototype.
 
 **_Usability - The ease of use of the app:_**
 
