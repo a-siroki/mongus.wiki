@@ -45,10 +45,6 @@ _The Mungus solution was created to help international students culturally integ
 * **Chat simulation**: secondary prototype to simulate environment where participants formed groups based on common interest
 * **High-fidelity prototype**: an MVP based web application that is consistent with the system requirements derived from research and user needs
 
-# Research 
-
-# Conceptual Design
-
 # Prototype
 
 ## Initial Prototype
