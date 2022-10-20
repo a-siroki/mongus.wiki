@@ -242,5 +242,3 @@ After this we created a poster that would further explain our concept, as well a
 
  
 
-## Week 12
-
