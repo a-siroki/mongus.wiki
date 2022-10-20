@@ -4,6 +4,9 @@ Mungus Instagram Link:
 
 https://instagram.com/culturally_mungus?igshid=NzNkNDdiOGI=
 
+<img width="900" alt="Screen Shot 2022-10-20 at 11 17 21 am" src="https://user-images.githubusercontent.com/88064178/196834560-718b9da8-901d-437f-ba83-74c93fafb49c.png">
+
+
 ![image](https://user-images.githubusercontent.com/109805074/196888905-6d562a3b-8880-4ea4-9443-42d8dacaae7d.png)
 # Summary 
 Many international students tend to struggle with cultural integration into local culture as they have to often fail to make local Australian friends. Similarly, many local students who have just enrolled at a university struggle to find new friends, particularly at the beginning of their university journey. Our extensive research suggests that people in the university setting form long term friendships based on common interests or goals, ranging from classroom coursework to personal hobbies and achievements. We thus leverage these insights to bring a novel solution to the market, aiming to provide international and local students with an opportunity to develop relationships with each other from their first day at the university.
