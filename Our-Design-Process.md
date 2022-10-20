@@ -1,4 +1,6 @@
 
+[Statement of Delivery Aleks Siroki 46855039.pdf](https://github.com/a-siroki/mongus/files/9828749/Statement.of.Delivery.Aleks.Siroki.46855039.pdf)
+
 # Promotional Materials
 
 Mungus Instagram Link:
