@@ -80,7 +80,13 @@ _The Mungus solution was created to help international students culturally integ
 # Prototype
 
 ## Initial Prototype
-We used several different [storyboards](https://github.com/a-siroki/mongus/wiki/Appendix#storyboards) to design initial sketches according to the needs of [our user group](https://github.com/a-siroki/mongus/wiki/Ongoing-Documentation#week-9). As seen in Figure 1, we made a low-fi prototype in order to quickly visualise the concept and present it to our target users early in the process. The purpose of this was to see if our target users would use and find value in such an application. This also helped us make future design decisions such as ideating on user interface.
+We used several different [storyboards](https://github.com/a-siroki/mongus/wiki/Appendix#storyboards) to design initial sketches according to the needs of [our user group](https://github.com/a-siroki/mongus/wiki/Ongoing-Documentation#week-9).
+ 
+![image](https://user-images.githubusercontent.com/109805074/196978586-50bd2c5f-875b-4d0d-bac9-3f66b446cece.png)
+
+_Storyboard of one of the regular users_
+
+As seen in Figure 1, we made a low-fi prototype in order to quickly visualise the concept and present it to our target users early in the process. The purpose of this was to see if our target users would use and find value in such an application. This also helped us make future design decisions such as ideating on user interface.
 
 ![image](https://user-images.githubusercontent.com/109805074/196886348-637a3004-13e8-46ba-bdc6-0c5c86d5d647.png)
 
