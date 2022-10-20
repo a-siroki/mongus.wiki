@@ -1,4 +1,6 @@
 
+![image](https://user-images.githubusercontent.com/109805074/196888905-6d562a3b-8880-4ea4-9443-42d8dacaae7d.png)
+
 # Process
 
 **How did you tackle this problem?**
@@ -57,13 +59,13 @@ As seen in Figure 1, we made a low-fi prototype in order to quickly visualise th
 _Figure 1: Sketch of the initial prototype_
 
 ## Figma & Simulations
-As seen in Figure 2 Medium-Fidelity Prototype was introduced to further improve usability and design of an interface according to the user needs 
+As seen in Figure 2 [Medium-Fidelity Prototype](https://www.figma.com/file/fTkx7TTr3qphHhpnqMhANK/TeamMongus-Project?node-id=0%3A1) was introduced to further improve usability and design of an interface according to the user needs 
 
 ![image](https://user-images.githubusercontent.com/109805074/196886715-3d88abda-f17b-4ec3-8548-48b58aea7468.png)
 
 _Figure 2: Medium fidelity prototype we used to test and improve our concept from usability perspective_
 
-As Figure 3 indicates, we needed to create an interactive chat simulation to prove that the concept works. We simulated the experience to test the effectiveness of our concept using a Discord server as a chatting platform.
+As Figure 3 indicates, we needed to create an [interactive chat simulation](https://github.com/a-siroki/mongus/wiki/Ongoing-Documentation#stand-up) to prove that the concept works. We simulated the experience to test the effectiveness of our concept using a Discord server as a chatting platform.
 * Based on a common interest, in this case being CSGO we found 5 volunteers, three international students and two local students and placed them in a discord chatting channel together.
 * We found that our concept worked, the users were actively interacting/chatting and the simulated ChatBot worked to spark up conversations when it died down.
 
@@ -73,12 +75,12 @@ As Figure 3 indicates, we needed to create an interactive chat simulation to pro
 _Figure 3: Chat simulation using Discord Second prototype was used to test assumptions in relation to our concept._
 
 ### User Feedback
-**Feedback about concept:**
+**Concept:**
 * Introduce a community wall pages for events - not tied to user’s specific interests
 * Inform the user that he must sign up with UQ email in the Sign Up process.
 * Improve survey questions - provide a clear reasoning for the goal of the survey
 
-**Feedback about Usability**
+**Usability**
 * Clear title for the survey page - “Personal Characteristics”
 * Add a search bar to search for any group chat
 * Make the buttons larger, interactive (Hover effect) and more colourful
@@ -86,7 +88,11 @@ _Figure 3: Chat simulation using Discord Second prototype was used to test assum
 
 
 ## Iterated Prototype - Web Application 
+Final version of the prototype was built from insights collected during user testing session, chat simulation, interviews and observations. We used it to conducted final user testing session for this sprint.
 
+![image](https://user-images.githubusercontent.com/109805074/196892885-220a87f7-92ad-40c4-85c2-d89746396e77.png)
+
+_Final prototype in the form of a web application_
 
 ### User Feedback
 We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/User-Testing-Session-Data) to evaluate our concept from two perspectives. The goal was to improve the overall satisfaction from using the app. 
