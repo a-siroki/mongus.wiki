@@ -3,6 +3,13 @@
 # Summary 
 
 # Process
+Many international students tend to struggle with cultural integration into local culture as they have to often fail to make local Australian friends. Similarly, many local students who have just enrolled at a university struggle to find new friends, particularly at the beginning of their university journey. Our extensive research suggests that people in the university setting form long term friendships based on common interests or goals, ranging from classroom coursework to personal hobbies and achievements. We thus leverage these insights to bring a novel solution to the market, aiming to provide international and local students with an opportunity to develop relationships with each other from their first day at the university.
+
+Mungus is an instant messaging social platform designed for incoming international and local students. The app consolidates students of different backgrounds, languages and ethnicities by automatically allocating students into group chats based on their hobbies and interests with relevant data captured as a compulsory survey during the sign-up process. 
+
+To increase the probability of active chatting in the group chats, the compulsory survey captures data related to each user’s social skills such as leadership ability and level of extrovertness to identify and designate a team leader (admin) for each group chat, responsible for maintenance of the allocated group chat. To further stimulate chat activity, gif notifications and local community event notifications are automatically pushed into the chat on a regular basis. 
+
+To leverage Mungus capabilities, we advise the university to make the sign-up process mandatory for all incoming students during the welcome week. 
 
 **How did you tackle this problem?**
 
