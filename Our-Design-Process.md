@@ -149,3 +149,14 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 * Framework Analysis breakdown 
 * Web application program implication (HTML/CSS)
 * User Testing Plan & User testing results analysis 
+
+### Sean Di mario
+* Observations 
+* Interviews
+* Data Analysis/finding insights
+* Concept Design
+* Personas
+* Low-Fidelity Prototype
+* Promotional Material
+* Poster
+
