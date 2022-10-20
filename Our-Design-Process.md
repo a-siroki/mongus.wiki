@@ -129,3 +129,10 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 - Figma Prototype
 - HTML pages for Coded Prototype
 - Documentation
+
+### Aleks Siroki
+- Academic Research, Interviews, Observations
+- User testing sessions
+- Testing session analysis and reflection
+- HTML, CSS for web application
+- Documentation
