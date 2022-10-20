@@ -1,4 +1,3 @@
-# Table Of Contents
 
 # The Design Process
 [1000 words]
