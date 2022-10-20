@@ -55,7 +55,6 @@ _The Mungus solution was created to help international students culturally integ
 **Limitations**
 1. Cannot force human interaction, can only guide them close to points of interaction
 1. Testing final prototype would require a lot of time and resources therefore the simulations are not tested more all cases & could present test case bias.
-1. How ideas evolved 
 1. Initially began with an event-driven solution which will host an in-person event for international students to meet other students, however, this failed to find sources of inspiration for participation
 1. Then transitioned to monetary incentives for cultural integration, but this meant that the relationships were not created organically and were highly dependant on the incentive
 1. Finally evolved into a solution which sorts all new UQ students according to interests, background and language proficiency & placed them into group chats.
