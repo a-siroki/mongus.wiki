@@ -50,14 +50,48 @@ _The Mungus solution was created to help international students culturally integ
 # Prototype
 
 ## Initial Prototype
-### Figma & Simulations 
-#### User Feedback
+As seen in Figure 1, we made a low-fi prototype in order to quickly visualise the concept and present it to our target users early in the process. The purpose of this was to see if our target users would use and find value in such an application. This also helped us make future design decisions such as ideating on user interface.
+
+![image](https://user-images.githubusercontent.com/109805074/196886348-637a3004-13e8-46ba-bdc6-0c5c86d5d647.png)
+
+_Figure 1: Sketch of the initial prototype_
+
+## Figma & Simulations
+As seen in Figure 2 Medium-Fidelity Prototype was introduced to further improve usability and design of an interface according to the user needs 
+
+![image](https://user-images.githubusercontent.com/109805074/196886715-3d88abda-f17b-4ec3-8548-48b58aea7468.png)
+
+_Figure 2: Medium fidelity prototype we used to test and improve our concept from usability perspective_
+
+As Figure 3 indicates, we needed to create an interactive chat simulation to prove that the concept works. We simulated the experience to test the effectiveness of our concept using a Discord server as a chatting platform.
+* Based on a common interest, in this case being CSGO we found 5 volunteers, three international students and two local students and placed them in a discord chatting channel together.
+* We found that our concept worked, the users were actively interacting/chatting and the simulated ChatBot worked to spark up conversations when it died down.
+
+![image](https://user-images.githubusercontent.com/109805074/196887125-b83076e3-793d-4277-89dc-b70f05275c58.png)
+![image](https://user-images.githubusercontent.com/109805074/196887138-705c9c60-864f-4030-b051-99f029497afc.png)
+
+_Figure 3: Chat simulation using Discord Second prototype was used to test assumptions in relation to our concept._
+
+### User Feedback
+**Feedback about concept:**
+* Introduce a community wall pages for events - not tied to user’s specific interests
+* Inform the user that he must sign up with UQ email in the Sign Up process.
+* Improve survey questions - provide a clear reasoning for the goal of the survey
+
+**Feedback about Usability**
+* Clear title for the survey page - “Personal Characteristics”
+* Add a search bar to search for any group chat
+* Make the buttons larger, interactive (Hover effect) and more colourful
+* Make group icons interactive - add a Hover effect
 
 
 ## Iterated Prototype - Web Application 
-When final prototype in the form of a web application was built we conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/User-Testing-Session-Data) to evaluate our concept from two different perspectives. **Firstly**, we identified weaknesses in the design and usability issues of the application. Collected feedback was be used to improve the overall satisfaction from using the app. **Secondly**, [user testing](https://github.com/a-siroki/mongus/wiki/Ongoing-Documentation#week-11) feedback helped to evaluate the eligibility of the concept in terms of derived value from using the app - stimulate the growth of organic friendships.
 
-#### User Feedback
+
+### User Feedback
+We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/User-Testing-Session-Data) to evaluate our concept from two perspectives. The goal was to improve the overall satisfaction from using the app. 
+* **Firstly**, we identified [usability issues](https://github.com/a-siroki/mongus/wiki/Ongoing-Documentation#user-testing-session-summary) in the design
+* **Secondly**, we evaluated the eligibility of the concept in terms of [perceived value](https://github.com/a-siroki/mongus/wiki/Ongoing-Documentation#user-testing-session-summary)
 
 ## Future Directions
 1. Tutorial guideline for first time users is needed to step users through the web application, allowing them to fully explore the functionalities within the web and breaking down of any misconceptions of the application. This enables individuals to get past the initial ‘user interaction barrier’ they may face.
