@@ -211,8 +211,57 @@ In total of five sessions with expert users were conducted where they were asked
  
 Table shows time needed to accomplish a task and the difference between expert and regular users in terms of ratio. This helped us to identify issues with the flow and pages.
 
-### User Test Session
+### User Testing Session
+In total 5 people selected that match our target audience profile and approximately 20 minutes were allocated per 1 testing round. The entire testing stage was split into 3 parts.
 
+**Before the testing session:**
+We introduced the prototype and explained details to the participant. In addition, we intended to gather more qualitative data, thus we asked users to "Think Aloud" during the test.
+
+**During the testing session:**
+After the introduction, we began conducting a testing session, where we presented several tasks to the participants. All three tasks represent key insights from the concept, thus it was paramount to understand how easy it is to use our app and if not, what can be improved in the future direction. In addition, during the session we quietly observed emotional response - body movement, facial expressions, etc. Finally, each participant was allowed to complete a task 2x times. This is because, we needed to understand whether there are any technical implications related to usability or not. As seen in the Table 2, the summary of _Time on Task_ and _Think Aloud_ notes indicate what areas of the app we need to improve in the future. 
+
+| Task Number                                                                           | Time on Task (seconds)                                                                                                                     | Think Aloud Notes                                                                                                                                                                                                                             |
+|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1 Sign into the application and start a conversation with the room.**                   | 01:28 - first attempt 49 seconds - second attempt                                                                                          | - Login password field must be duplicated in case a user mistypes - Survey page 1: what is the difference between “What your top 3 hobbies” vs “What is your hobby”? - Survey page 2: missing explanation for the leadership skill rating     |
+| **2 Find the community events page. Read comments and learn more about published events** | 35 seconds - first attempt 27 seconds - second attempt                                                                                     | - Button is at the bottom can’t located immediately - Would be nice to have sign up option                                                                                                                                                    |
+| **3 Find another chat room to join.**                                                     | 33 seconds - first attempt 37 seconds - second attempt (second attempt was longer because participant decided to explore additional chats) | - Like the idea of offering multiple options on the same page. Like view all chats and browse through additional chats. - (Explained GIF functionality) I always use emojis and GIFs, it’s a part of my lifestyle. I like this functionality. |
+
+**After the user testing session**
+To collect more qualitative data after the testing round, additionally we created several post interview questions that provided us with valuable insights. For example, we asked questions related to the ideation part where we wanted to “design with users” and identify secondary concepts that would improve user experience.
+* Based on your testing, what other features do you think could be added to the application to increase interactivity between individuals on this platform?
+* Can you think of any design changes that you think could help the prototype in terms of functionality and usability?
+
+_When the testing session was concluded, we analyzed insights and summarized key points that would be used in the future to improve the concept that our team designed._
+
+### User Testing Session Summary
+The primary purpose of the user testing session was to evaluate our concept from two different perspectives. **Firstly**, we identified weaknesses in the design and usability issues of the app. Collected feedback will be used to improve the overall satisfaction from using the app. **Secondly**, user testing feedback helped to evaluate the eligibility of the concept in terms of derived value from using the app - unite students based on common interests.
+
+**_Usability - The ease of use of the app:_**
+
+**Good:** 
+* Several chat rooms give plenty of options to choose from
+* Ability to express yourself using different interactions (emoji, images, GIF)
+* Search chat feature helps to quickly find necessary interest
+
+**Require Improvement:**
+* Introduce consistent UI across all pages
+* Examples or expectations from the chat. Clearly illustrate what users can discover in the chat rooms
+* Discuss and explain what means to become an administrator
+* Hard to identify the chat user visited or joined
+* Missing functionality such as invite user, add user or complain on user to help prevent spam
+* Password field must be duplicated to mitigate risks with mistyped words (wanted to type: 12345 / actually types: 123456)
+* Forgot password functionality to restore password via a phone, email or QR code
+
+_**Idea - The main purpose of using the app:**_
+
+**Good:**
+* Community wall discussion functionality is helpful to get to know another participant prior to joining the event. Usually, people don’t know the list of attendees. This feature helps to quickly find like minded people and form new relationships based on the interest.
+* Chat room functionality based on the questionnaire is highly appreciated, because people can view several options and establish new connections (find friends) in multiple areas of interest, at the same time
+
+**Require Improvement:**
+* Organic friendship formation - because all people are different, it is hard to solve specific needs of the user. When people join the "Game of Thrones", although they are united by a common interest, in chat however, they break apart because of the specific value they were after - characters, scenes, "Red Wedding", House Targaryen, etc. Here, the very meaning of the interest implies creating additional sub chats specific to the interest. For example, sub chat for “House Targaryen”. This issue appears only after participants joined the chat and discovered that it solely consists of fans who don't actually know a lot about characters nor who played what role in the series.
+
+* Ambassador role - administrator needs to be highly extroverted and immediately understand his task and purpose. As of right now, the concept of an ambassador is not clear in terms of what value it brings to a highly active and social person. In addition, being administrator implies visiting chat rooms daily (_maintain order, kick users out, participate in discussion_). Such activities can consume a lot of free time which our user group doesn't have.
 
 ### Promotional Material and Poster
 
