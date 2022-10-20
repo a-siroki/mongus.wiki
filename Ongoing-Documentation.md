@@ -30,7 +30,7 @@ The design opportunities or key concepts that were developed through the brainst
 * **Socialising** - event or an activity where students collaborate and cooperate in a multicultural group environment
 * **Gamification** - allow students collect points that can be used as an intervention that tackles procrastination (playing a game vs discovering new)
 
-_Once enough data was collected, we planned out several user interview sessions as well as used other means to derive as much qualitative and quantitative data as possible._
+_Once enough data was collected, we planned out [several user interview sessions](https://github.com/a-siroki/mongus/wiki/Appendix#round-2-interviews) as well as used other means to derive as much qualitative and quantitative data as possible._
 
 ### Planned out user interview first rounds
 From the demographic perspective we focused on international students aged 18 to 30 who are currently on a student visa. Furthermore, to fully comprehend the scope of the problem we were facing within our domain space, we were planning to conduct a first round of interviews and learn more about cultural assimilation. 
@@ -235,10 +235,10 @@ Our pivot for the project revolved around asking the question on what it truly m
 Due to the redirection of our solution, more interviews were conducted to consider local perspective as well as attaining an understanding on how different social clubs were able to engage with their international students. Raw data from the interviews were then analysed and placed into a miro board for major common insights to be grouped up and discussed about.
 
 Structure of interviews:
-* 3 rounds of interviews were completed
-  * Round 2 interviews were based off asking further questions to individuals with supplementary questions on their experience with culturally integrating through social clubs and events
-  * Round 3A interviews were structured to attain the perspective of cultural integration from international students 
-  * Round 3B interviews were structured to attain further insights on how locals viewed cultural integration together with internationals
+* [3 rounds of interviews](https://github.com/a-siroki/mongus/wiki/Appendix) were completed
+  * [Round 2](https://github.com/a-siroki/mongus/wiki/Appendix#round-2-interviews) interviews were based off asking further questions to individuals with supplementary questions on their experience with culturally integrating through social clubs and events
+  * [Round 3A interviews](https://github.com/a-siroki/mongus/wiki/Appendix#round-3a-interviews-club-executives) were structured to attain the perspective of cultural integration from international students 
+  * [Round 3B interviews](https://github.com/a-siroki/mongus/wiki/Appendix#round-3b-interviews-locals) were structured to attain further insights on how locals viewed cultural integration together with internationals
 
 Link to MIRO board: https://miro.com/app/board/uXjVPXQH1DI=/?share_link_id=897301423509
 
@@ -255,7 +255,7 @@ From the above interview rounds, the main insights gathered are as follows:
 * Creative **event driven system** that is looking to **facilitate interactions between individuals** or even groups.
 * **Mandatory events or actions**, though often negatively perceived, can be used as an **initial catalyst for cultural integration** which would lead to such events or actions being **perceived positively in the long run**
 
-In combination with interviews conducted, academic research was also completed to check existing solutions that had been implemented. These formed the bases of identification of what issues we should look out and the findings are as follows:
+In combination with interviews conducted, [academic research](https://github.com/a-siroki/mongus/wiki/Appendix#research-into-existing-technologies-at-uq) was also completed to check existing solutions that had been implemented. These formed the bases of identification of what issues we should look out and the findings are as follows:
 
 * **Personalisation and long-term commitment** - a custom tailored plan that unifies events, cultural and social activities in a form of a journey that lasts throughout the semester.
 * **Unification of the search results** - events, social and cultural activities aggregator platform that acts as a central hub for UQ students to help them quickly learn about events, social and cultural activities.
@@ -282,11 +282,24 @@ As well as this, the purpose of the test the purpose of the tests was to find if
 
 <img width="700" alt="Screen Shot 2022-10-15 at 9 37 26 pm" src="https://user-images.githubusercontent.com/88064178/195984458-033e7841-d1fc-47ac-9a4d-4f6eedffc215.png">
 
-
 From this test we found that users could easily understand the purpose of the application and found value in such a solution. While some of the menus needed refining, the importance of validating the value our solution would bring to target users by visually showing it to them was the most important aspect of this testing. From this, we created the medium fidelity prototype: 
 
 ![image](https://user-images.githubusercontent.com/109805074/196890989-73b9274f-6047-4891-85e6-e53b81fa18cf.png)
 Screenshot of the medium fidelity Figma prototype 
+
+In addition, [Observations](https://github.com/a-siroki/mongus/wiki/Appendix#observation-insights) helped to identify key demographics which we used to further improve the research. For the next iteration of the design process, we conducted observations of our target demographic. Finding situations where we could best identify key interaction patterns and personal characteristics. The situations which we observed were:
+
+* Educational environment (studio)
+* University food court
+* College Dining hall
+* Professional networking event
+
+In addition, we used [storyboarding technique](https://github.com/a-siroki/mongus/wiki/Appendix#storyboards) and mapped our key personas that would use the app. We created a set of scenarios to better understand the design direction. That is construction of user interface to match the needs of our personas.
+
+![image](https://user-images.githubusercontent.com/109805074/196977404-5cd49392-acb5-4a7e-82a7-e1c0c9bf0d29.png)
+
+_Screenshot of the storyboard for one of our user groups_
+
 
 ## Week 10
 The week was designated to conducting user testing for the medium fidelity Figma prototype that was generated over the weekend of Week 9. 
