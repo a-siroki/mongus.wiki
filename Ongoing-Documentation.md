@@ -191,14 +191,19 @@ Overall, the group chat based on common interests, with automated bot guidance t
 
 ## Week 11
 
+Code and User Testing
+
+
+
+
 
 Throughout Week 11 we worked on creating promotional material that would successfully show off and even explain the prototype even when we are not there to explain it. To do this in a way that lived on we created a Mungus instagram page and posted various images and undertook a 'marketing campaign' that would show off our concept/idea in sizeable chunks suitable to grab the average viewers attention. To take this further, we also gained a few followers to 'grow' the page. 
 https://instagram.com/culturally_mungus?igshid=NzNkNDdiOGI=
 
 <img width="378" alt="Screen Shot 2022-10-20 at 11 17 21 am" src="https://user-images.githubusercontent.com/88064178/196833545-37bb7785-3476-4d8a-875f-4584eb4f06c4.png">
 
-After thus we created a poster that would further explain our concept, as well as the initial problem space and an overview of our iterative process throughout the semester. The poster follows the same styling as the instagram page to ensure consistency and make them somewhat of a pair. For this we used a combination of Canva and Photoshop. 
-<img width="400" alt="Screen Shot 2022-10-20 at 11 17 21 am" src="https://user-images.githubusercontent.com/88064178/196834560-718b9da8-901d-437f-ba83-74c93fafb49c.png">
+After this we created a poster that would further explain our concept, as well as the initial problem space and an overview of our iterative process throughout the semester. The poster follows the same styling as the instagram page to ensure consistency and make them somewhat of a pair. For this we used a combination of Canva and Photoshop. 
+<img width="500" alt="Screen Shot 2022-10-20 at 11 17 21 am" src="https://user-images.githubusercontent.com/88064178/196834560-718b9da8-901d-437f-ba83-74c93fafb49c.png">
 
 
  
