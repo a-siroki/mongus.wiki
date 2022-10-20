@@ -123,7 +123,7 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 
 ## Team Roles
 
-# Sergey Gerasimov
+### Sergey Gerasimov
 - Research, Interviews, Data Collection and Analysis
 - Concept Design and Requirements
 - Figma Prototype
