@@ -151,5 +151,5 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 * Story boarding 
 * Personas 
 * Framework Analysis breakdown 
-* Web application program implication
+* Web application program implication (HTML/CSS)
 * User Testing Plan & User testing results analysis 
