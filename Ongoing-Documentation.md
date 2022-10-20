@@ -231,6 +231,11 @@ _**Idea - The main purpose of using the app:**_
 
 * Ambassador role - administrator needs to be highly extroverted and immediately understand his task and purpose. As of right now, the concept of an ambassador is not clear in terms of what value it brings to a highly active and social person. In addition, being administrator implies visiting chat rooms daily (_maintain order, kick users out, participate in discussion_). Such activities can consume a lot of free time which our user group doesn't have.
 
+## Future Directions
+1. Tutorial guideline for first time users is needed to step users through the web application, allowing them to fully explore the functionalities within the web and breaking down of any misconceptions of the application. This enables individuals to get past the initial ‘user interaction barrier’ they may face.
+1. Implementation of an add/remove as well as report functionality would allow for the continuation of the cultural integration process. This is because it would enable users the freedom to join/ leave chats if they think that it will improve their journey to culturally integrate and form meaningful relationships
+1. Creation of mini breakout chat rooms would satisfy the system requirement of common interests, allowing users to easily connect to others who have the same niche interest.
+
 ### Promotional Material and Poster
 
 Throughout Week 11 we worked on creating promotional material that would successfully show off and even explain the prototype even when we are not there to explain it. To do this in a way that lived on we created a Mungus instagram page and posted various images and undertook a 'marketing campaign' that would show off our concept/idea in sizeable chunks suitable to grab the average viewers attention. To take this further, we also gained a few followers to 'grow' the page. 
