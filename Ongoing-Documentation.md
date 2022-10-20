@@ -191,11 +191,11 @@ Overall, the group chat based on common interests, with automated bot guidance t
 
 ## Week 11
 
-##Code and User Testing
+### Code and User Testing
 
 insert 
 
-##Promotional Material and Poster
+### Promotional Material and Poster
 
 Throughout Week 11 we worked on creating promotional material that would successfully show off and even explain the prototype even when we are not there to explain it. To do this in a way that lived on we created a Mungus instagram page and posted various images and undertook a 'marketing campaign' that would show off our concept/idea in sizeable chunks suitable to grab the average viewers attention. To take this further, we also gained a few followers to 'grow' the page. 
 https://instagram.com/culturally_mungus?igshid=NzNkNDdiOGI=
