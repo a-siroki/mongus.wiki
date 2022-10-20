@@ -57,11 +57,11 @@ Structure of interviews:
   * Round 3A interviews were structured to attain the perspective of cultural integration from international students 
   * Round 3B interviews were structured to attain further insights on how locals viewed cultural integration together with internationals
 
-<p align="center"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/195999972-514a4a99-00d3-4108-a26a-435063c97a9d.png"></p>
+<p align="center"><img width="1000" alt="image" src="https://user-images.githubusercontent.com/109809229/195999972-514a4a99-00d3-4108-a26a-435063c97a9d.png"></p>
 
-<p align="center"><img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000007-b06e2417-3a25-474e-81a7-f5b6b49efa01.png"></p>
+<p align="center"><img width="1000" alt="image" src="https://user-images.githubusercontent.com/109809229/196000007-b06e2417-3a25-474e-81a7-f5b6b49efa01.png"></p>
 
-<p align="center"> <img width="452" alt="image" src="https://user-images.githubusercontent.com/109809229/196000027-40597446-f2de-48bf-aace-c5c1378213a4.png"></p>
+<p align="center"> <img width="1000" alt="image" src="https://user-images.githubusercontent.com/109809229/196000027-40597446-f2de-48bf-aace-c5c1378213a4.png"></p>
 
 
 From the above interview rounds, the main insights gathered are as follows:
@@ -89,14 +89,19 @@ The system requirements we found are in the research report. The following is th
 [Low Fidelity Prototype.pdf](https://github.com/a-siroki/mongus/files/9791918/iPhone.13.Pro.Max.pdf)
 
 The purpose of this prototype was to visualise the initial concept we created as well as to quickly test the concept with target users to find if they would use and find value in such an application. 
- As well as this, the purpose of the test the purpose of the tests was to find if the overall concept made sense to users in terms of how quickly they got a hold of the different menus and features. The users tested were found based on the personas we created as shown below:
-<img width="260" alt="Screen Shot 2022-10-15 at 9 37 39 pm" src="https://user-images.githubusercontent.com/88064178/195984445-88337bd0-c83b-4e42-97a1-1cc9d3708174.png">
-<img width="262" alt="Screen Shot 2022-10-15 at 9 37 13 pm" src="https://user-images.githubusercontent.com/88064178/195984454-d7231ee6-3921-4b48-8796-fb978ca1ff71.png">
-<img width="260" alt="Screen Shot 2022-10-15 at 9 37 26 pm" src="https://user-images.githubusercontent.com/88064178/195984458-033e7841-d1fc-47ac-9a4d-4f6eedffc215.png">
+As well as this, the purpose of the test the purpose of the tests was to find if the overall concept made sense to users in terms of how quickly they got a hold of the different menus and features. The users tested were found based on the personas we created as shown below:
+
+<img width="700" alt="Screen Shot 2022-10-15 at 9 37 39 pm" src="https://user-images.githubusercontent.com/88064178/195984445-88337bd0-c83b-4e42-97a1-1cc9d3708174.png">
+
+<img width="700" alt="Screen Shot 2022-10-15 at 9 37 13 pm" src="https://user-images.githubusercontent.com/88064178/195984454-d7231ee6-3921-4b48-8796-fb978ca1ff71.png">
+
+<img width="700" alt="Screen Shot 2022-10-15 at 9 37 26 pm" src="https://user-images.githubusercontent.com/88064178/195984458-033e7841-d1fc-47ac-9a4d-4f6eedffc215.png">
+
 
 From this test we found that users could easily understand the purpose of the application and found value in such a solution. While some of the menus needed refining, the importance of validating the value our solution would bring to target users by visually showing it to them was the most important aspect of this testing. From this, we created the medium fidelity prototype: 
-<img width="1879" alt="Screen Shot 2022-10-15 at 9 39 29 pm" src="https://user-images.githubusercontent.com/88064178/195984531-4bdf4eb2-4f6d-417f-9fe3-e4ca32257404.png">
 
+![image](https://user-images.githubusercontent.com/109805074/196890989-73b9274f-6047-4891-85e6-e53b81fa18cf.png)
+Screenshot of the medium fidelity Figma prototype 
 
 ## Week 10
 The week was designated to conducting user testing for the medium fidelity Figma prototype that was generated over the weekend of Week 9. 
