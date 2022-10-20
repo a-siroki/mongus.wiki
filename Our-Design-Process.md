@@ -145,3 +145,11 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 - Documentation
 - Formed product pitch 
 
+### Caleb Ang
+* Observations
+* Interviews (Interview Test Plans/ User Interview Analysis)
+* Story boarding 
+* Personas 
+* Framework Analysis breakdown 
+* Web application program implication
+* User Testing Plan & User testing results analysis 
