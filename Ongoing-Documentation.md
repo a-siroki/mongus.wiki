@@ -327,6 +327,14 @@ The script was developed that would be read to each user to provide the user wit
 ![image](https://user-images.githubusercontent.com/109805074/196030301-151da55f-7db4-44e7-a475-cbe098f2756c.png)
 ![image](https://user-images.githubusercontent.com/109805074/196030303-3f9a73a6-1afe-417f-9565-4abd75451239.png)
 
+Storyboards & Wireframes
+The following methods we have chosen to conceptualize our design are Storyboards and Wireframes [[Appendix](https://github.com/a-siroki/mongus/wiki/Appendix)] 
+
+**Firstly**, Storyboards are crucial in the design process as Babich (2017) stated that storyboarding in a UX design process is a great instrument for ideating a design. It was further implied that storyboards plan out the journey of users (personas) which help designers to tie in research findings, user stories and personas to develop requirements that are needed in the product ([Babich, 2017](https://github.com/a-siroki/mongus/wiki/Appendix)).
+
+**Secondly**, Wireframes are also crucial in the prototype design process. Experience UX (n.d.) defined wireframes to be laying out content and how the page flows/works. It is also stated that wireframes are used in early development of a prototype to establish the structure of the prototype before the User Interface and content is added ([Experience UX, n.d.](https://github.com/a-siroki/mongus/wiki/Appendix)). An advantage of using wireframes is that it provides early feedback after user testing with users on how the page flows and it ensures the page contents and functionality are structured well before designers can go ahead with designing a User Interface for the prototype ([Experience UX, n.d.](https://github.com/a-siroki/mongus/wiki/Appendix)).
+
+
 ### Findings 
 
 If Mungus application is going to push event notifications to encourage students to meet up with each other, don’t limit the events to specific group chats only. Rather, give the users an ability to browse all events in a form of a community page that is not tied down to their interests. Thus, having events both in a communal page and in group chats provides users with additional flexibility in which events they would like to attend. On the community wall, the users, for example, can see all ongoing events and join a general discussion with all university students participating. The links to sign up to the event can also be provided on the community wall.
