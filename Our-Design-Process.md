@@ -176,3 +176,10 @@ We conducted [a user testing session](https://github.com/a-siroki/mongus/wiki/Us
 * Promotional Material
 * Poster
 
+### Hazeem bin Suffian
+* Observations
+* Interviews
+* Extracting Insights
+* Personas
+* Creating Functionality of Web Application (JavaScript)
+* Documentation
