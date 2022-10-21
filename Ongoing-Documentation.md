@@ -403,6 +403,11 @@ Overall, the group chat based on common interests, with automated bot guidance t
 ## Week 11
 
 ### Code and Development
+
+**HTML & CSS**
+The web application was created with HTML code with different types of tags such as forms, input, table, and etc. The applications consist of eight different HTML files. The styling of the applications were done with CSS and it consists of five different CSS files for the different HTML pages in our web application.
+
+**JavaScript**
 The code language that was used to produce our working web application was JavaScript. Our web app consists of two JavaScript files that are crucial to having a working groupchat in our web app. The groupchat functionality was inspired by [ScaleDrone](https://www.scaledrone.com/blog/javascript-chat-room-tutorial/) where we had to have a unique channel ID created by ScaleDrone. From this, the groupchat code was made with pure JavaScript. The names that appear in the groupchat is created by the user's input from the welcome/sign up page. When the user inputs their name, a JavaScript file consists of code that stores the user's input. When the user enters the groupchat, another JavaScript file will consist of code where their name that the user had previously inputted will be called and shown in the groupchat.  
 
 ### User Testing Session Summary
